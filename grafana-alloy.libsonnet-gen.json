@@ -1,0 +1,10 @@
+{
+  "description": "grafana-alloy jsonnet library",
+  "groups": "grafana.com",
+  "discover": {
+    "type": "github",
+    "repo": "https://github.com/grafana/alloy",
+    "crdPath": "operations/helm/charts/alloy/charts/crds/crds",
+    "versionLimit": 4
+  }
+}
